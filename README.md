@@ -4,7 +4,7 @@ Este proyecto demuestra el uso de Spring Boot y [el SDK de Spring Zeebe](https:/
 
 ## Guía escrita
 
-Hay una guía para desarrollar este proyecto disponible en mi blog de [JavaCadabra][la guia]. Consulta dicha guía para obtener instrucciones paso a paso y explicaciones más detalladas.
+Para aprender a crear job workers paso a paso, consulta mi [guía de job workers con Camunda 8.8][la guia]. Usa una versión de Camunda más reciente que la de este proyecto y sus propios ejemplos, así que algunos puertos y dependencias cambian.
 
 ## Interacciones con Zeebe
 
@@ -16,7 +16,7 @@ En este proyecto se incluyen ejemplos de:
 
 ## Prerrequisitos
 
-1. Una instalación autoadministrada de Camunda en ejecución (consulte [la guía asociada][la guia] para obtener instrucciones).
+1. Una instalación autoadministrada de Camunda en ejecución (consulta la [documentación oficial](https://docs.camunda.io/docs/8.7/self-managed/setup/overview/)).
 2. [Maven](https://maven.apache.org/).
 3. Versión 17+ de un Java Development Kit (JDK).
 
@@ -42,5 +42,5 @@ Si el proyecto no se ejecuta, verifica lo siguiente:
 2. Se puede acceder al Zeebe Broker en `localhost:8080` y al Zeebe Gateway en `localhost:26500`, o ajustar el archivo `application.properties` para que coincida con tu configuración.
 
 
-[la guia]: https://javacadabra.vercel.app/bpmn/camunda/introduccion-a-camunda-8/2-comenzando-como-desarrollador-de-java-usando-spring/
+[la guia]: https://github.com/vicente-priego-aviles/camunda-job-workers-guide
 
